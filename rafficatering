@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UMKM Kuliner Nusantara</title>
+
+<style>
+:root{
+    --primary:#7a0c0c;
+    --secondary:#c9a24d;
+    --bg:#faf7f2;
+    --dark:#2c2c2c;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:var(--bg);
+    color:var(--dark);
+}
+
+/* HEADER */
+header{
+    background:linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+    url('https://images.unsplash.com/photo-1604908177522-040a1b1f3f02');
+    background-size:cover;
+    background-position:center;
+    padding:70px 20px;
+}
+
+.navbar{
+    max-width:1200px;
+    margin:auto;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:15px;
+}
+
+.logo img{
+    width:65px;
+    height:65px;
+    background:white;
+    padding:8px;
+    border-radius:14px;
+}
+
+.logo-text h1{
+    color:white;
+    font-size:26px;
+}
+
+.logo-text small{
+    color:#ddd;
+}
+
+.hero{
+    max-width:700px;
+    margin-top:70px;
+}
+
+.hero h2{
+    color:white;
+    font-size:44px;
+}
+
+.hero p{
+    color:#eee;
+    margin:15px 0 30px;
+}
+
+.btn{
+    background:#25D366;
+    color:white;
+    padding:14px 32px;
+    border-radius:40px;
+    font-weight:600;
+    text-decoration:none;
+}
+
+/* POSTER PROMO */
+.promo{
+    max-width:1200px;
+    margin:-50px auto 0;
+    padding:20px;
+}
+
+.promo-box{
+    background:linear-gradient(135deg,var(--primary),#b22222);
+    color:white;
+    border-radius:25px;
+    padding:40px;
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+    align-items:center;
+}
+
+.promo-box img{
+    width:100%;
+    border-radius:20px;
+}
+
+.promo-box h3{
+    font-size:32px;
+}
+
+.promo-box p{
+    margin:15px 0;
+    font-size:18px;
+}
+
+/* SECTION */
+section{
+    max-width:1200px;
+    margin:auto;
+    padding:80px 20px;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.title h3{
+    font-size:34px;
+    color:var(--primary);
+}
+
+/* MENU */
+.menu{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card-body{
+    padding:20px;
+}
+
+.card-body h4{
+    color:var(--primary);
+}
+
+.price{
+    margin-top:10px;
+    font-weight:700;
+    color:var(--secondary);
+}
+
+/* CONTACT */
+.contact{
+    background:var(--primary);
+    color:white;
+    border-radius:30px;
+    padding:50px 30px;
+    text-align:center;
+}
+
+.contact a{
+    display:inline-block;
+    margin:10px;
+    padding:12px 28px;
+    border-radius:30px;
+    background:#25D366;
+    color:white;
+    font-weight:600;
+    text-decoration:none;
+}
+
+.maps{
+    background:white;
+    color:var(--primary);
+}
+
+/* FOOTER */
+footer{
+    background:#1c1c1c;
+    color:white;
+    text-align:center;
+    padding:18px;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .promo-box{
+        grid-template-columns:1fr;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="navbar">
+        <div class="logo">
+            <img src="c:\Users\LENOVO\Downloads\WhatsApp Image 2026-01-05 at 12.39.12.jpeg" alt="Logo UMKM">
+            <div class="logo-text">
+                <h1>RAFFI CATERING</h1>
+                <small>Nasi Box & Snack Premium</small>
+            </div>
+        </div>
+
+        <div class="hero">
+            <h2>Nasi Box & Snack<br>Untuk Semua Acara</h2>
+            <p>Lezat • Higienis • Harga Bersahabat</p>
+            <a href="https://wa.me/6281234567890" class="btn">Pesan Sekarang</a>
+        </div>
+    </div>
+</header>
+
+<!-- POSTER PROMO -->
+<div class="promo">
+    <div class="promo-box">
+        <div>
+            <h3>🔥 Paket Hemat Acara</h3>
+            <p>Pesan minimal 50 box GRATIS snack & sambal tambahan</p>
+            <a href="https://wa.me/6281234567890" class="btn">Ambil Promo</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1601050690597-df0568f70950">
+    </div>
+</div>
+
+<section>
+    <div class="title">
+        <h3>Menu Nasi Box</h3>
+    </div>
+
+    <div class="menu">
+        <div class="card">
+            <img src="c:\Users\LENOVO\Downloads\50836efaa0dbcf242a54e9883c1e5212.jpg">
+            <div class="card-body">
+                <h4>Nasi Ayam Goreng</h4>
+                <p>Nasi, ayam goreng, sambal</p>
+                <div class="price">Rp 25.000</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\LENOVO\Downloads\images.jpg">
+            <div class="card-body">
+                <h4>Nasi Ayam Bakar</h4>
+                <div class="price">Rp 27.000</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\LENOVO\Downloads\nasi-rendang.jpg">
+            <div class="card-body">
+                <h4>Nasi Rendang</h4>
+                <div class="price">Rp 30.000</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="title">
+        <h3>Menu Snack</h3>
+    </div>
+
+    <div class="menu">
+        <div class="card">
+            <img src="c:\Users\LENOVO\Downloads\Resep-Risol-Mayo-Lumer-Cocok-Untuk-Usaha-Kuliner-1024x678.jpg">
+            <div class="card-body">
+                <h4>Risol Mayo</h4>
+                <div class="price">Rp 3.000</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="c:\Users\LENOVO\Downloads\resep-pastel-renyah-4.jpg">
+            <div class="card-body">
+                <h4>Pastel</h4>
+                <div class="price">Rp 2.500</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092">
+            <div class="card-body">
+                <h4>Snack Box</h4>
+                <div class="price">Rp 15.000</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section>
+    <div class="contact">
+        <h3>Pesan Sekarang</h3>
+        <p>📍 Griya Banjardowo Baru Block C No.426 jl.Teratai</p>
+        <a href="https://wa.me/62895403578022">WhatsApp</a>
+        <a class="maps" href="https://maps.app.goo.gl/5yZwRFhB3HxT1FJi9" target="_blank">
+            Google Maps
+        </a>
+    </div>
+</section>
+
+<footer>
+    © 2026 UMKM Kuliner Nusantara
+</footer>
+
+</body>
+</html>
